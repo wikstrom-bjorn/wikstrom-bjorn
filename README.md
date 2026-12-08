@@ -4,6 +4,14 @@
 
 I’m an independent researcher working at the intersection of sociology, philosophy and AI governance. I examine which assumptions break when AI moves from pilot to everyday use, who benefits, and who takes on the work or risk that success metrics can miss.
 
+This is personal as well as analytical: I care about what can disappear when AI works as intended—the ability to judge, challenge, and take work back when a system can no longer be trusted.
+
+## Current project
+
+I’m building [Scenario](https://github.com/wikstrom-bjorn/scenario), an experimental open-source engine for exploring how changed assumptions may affect dependencies and decisions. It is an early prototype, not a validated forecasting model.
+
+I’m looking for input from people involved in introducing or governing AI in public services. [Share general feedback or arrange a conversation](https://github.com/wikstrom-bjorn/scenario/discussions/1).
+
 ## Selected work
 
 - **[AI review: Who scrutinises AI success?](https://bjornwikstrom.com/)** — Questions about accountability, professional judgement and critical dependencies before an AI pilot scales.
