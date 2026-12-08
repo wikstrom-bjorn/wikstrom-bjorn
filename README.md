@@ -2,13 +2,13 @@
 
 **What can go wrong when AI works exactly as intended?**
 
-I’m an independent researcher working at the intersection of sociology, philosophy and AI governance. I examine which assumptions break when AI moves from pilot to everyday use, who benefits, and who takes on the work or risk that success metrics can miss.
+I’m an independent researcher working across sociology, philosophy, AI governance and sociotechnical foresight. I study how AI moves from pilot projects into everyday use: which assumptions break, how responsibility and hidden work shift, and what success metrics leave out.
 
-This is personal as well as analytical: I care about what can disappear when AI works as intended—the ability to judge, challenge, and take work back when a system can no longer be trusted.
+A question I return to is what can disappear when AI works as intended: people’s ability to judge, challenge, and take work back when they no longer trust a system.
 
 ## Current project
 
-I’m building [Scenario](https://github.com/wikstrom-bjorn/scenario), an experimental open-source engine for exploring how changed assumptions may affect dependencies and decisions. It is an early prototype, not a validated forecasting model.
+I’m building [Scenario](https://github.com/wikstrom-bjorn/scenario), an experimental open-source prototype for exploring how changing an assumption may affect dependencies and decisions. Its current core is deterministic; it is not an AI-powered forecasting tool or a validated model.
 
 I’m looking for input from people involved in introducing or governing AI in public services. [Share general feedback or arrange a conversation](https://github.com/wikstrom-bjorn/scenario/discussions/1).
 
